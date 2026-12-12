@@ -222,6 +222,16 @@ If you like what I do, maybe consider buying me a coffee/tea 🥺👉👈
 
 ---
 
+### 🎨 Snake Game Contribution
+
+<div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/aamirsofi/aamirsofi/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=65&section=footer"/>
 </div>
