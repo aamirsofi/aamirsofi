@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Aamir+Bashir!;" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Aamir+Bashir!;" alt="Animated greeting: Hi There! I'm Aamir Bashir." />
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=65&section=header&text=Aamir%20Bashir&fontSize=35&fontColor=fff&animation=twinkling&fontAlignY=40"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=65&section=header&text=Aamir%20Bashir&fontSize=35&fontColor=fff&animation=twinkling&fontAlignY=40" alt="Aamir Bashir profile header"/>
 </div>
 
 <div align="center">
@@ -37,7 +37,7 @@
 
 ```javascript
 const aamir = {
-  pronouns: "He" | "Him",
+  pronouns: ["He", "Him"],
   code: ["JavaScript", "TypeScript", "Python", "PHP"],
   askMeAbout: ["web dev", "tech", "open source"],
   technologies: {
@@ -226,12 +226,16 @@ If you like what I do, maybe consider buying me a coffee/tea 🥺👉👈
 
 <div align="center">
 
-![Snake animation](https://raw.githubusercontent.com/aamirsofi/aamirsofi/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aamirsofi/aamirsofi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aamirsofi/aamirsofi/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/aamirsofi/aamirsofi/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+</picture>
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=65&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=65&section=footer" alt="Decorative footer wave"/>
 </div>
