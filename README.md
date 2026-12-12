@@ -64,9 +64,9 @@ const aamir = {
 ### 🛠️ Tech Stack
 
 <div align="center">
-  
+
 **Languages:**
-  
+
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -109,21 +109,21 @@ const aamir = {
 ### 📊 GitHub Stats
 
 <div align="center">
-  
+
 **Account 1: @aamirsofi**
-  
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aamirsofi&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=aamirsofi&show_icons=true&theme=tokyonight&hide_border=true"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aamirsofi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-  
-<img src="https://github-readme-streak-stats.demolab.com/?user=aamirsofi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<img src="https://streak-stats.demolab.com/?user=aamirsofi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 **Account 2: @scientist3**
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=scientist3&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=scientist3&show_icons=true&theme=tokyonight&hide_border=true"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=scientist3&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.demolab.com/?user=scientist3&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  
+<img src="https://streak-stats.demolab.com/?user=scientist3&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
 </div>
 
 ---
@@ -158,43 +158,11 @@ Groovy       2 mins          ░░░░░░░░░░░░░░░░░
 
 ---
 
-### 🎨 Contribution Graphs
-
-<div align="center">
-  
-**@aamirsofi:**
-  
-![Aamir's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=aamirsofi&theme=tokyo-night&hide_border=true&area=true)
-
-**@scientist3:**
-
-![Scientist3's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=scientist3&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
----
-
 ### 💡 Random Dev Quote
 
 <div align="center">
-  
+
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-  
-</div>
-
----
-
-### 🔥 GitHub Trophies
-
-<div align="center">
-  
-**@aamirsofi:**
-  
-![trophy - aamirsofi](https://github-profile-trophy.vercel.app/?username=aamirsofi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
-**@scientist3:**
-
-![trophy - scientist3](https://github-profile-trophy.vercel.app/?username=scientist3&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 </div>
 
@@ -215,15 +183,15 @@ Groovy       2 mins          ░░░░░░░░░░░░░░░░░
 ### 🎯 GitHub Profile Summary Cards
 
 <div align="center">
-  
+
 **@aamirsofi:**
-  
+
 ![Aamir's GitHub profile summary card](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=aamirsofi&theme=tokyonight)
-  
+
 ![Aamir's GitHub profile stats card](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aamirsofi&theme=tokyonight)
-  
+
 ![Aamir's GitHub profile repos card](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aamirsofi&theme=tokyonight)
-  
+
 ![Aamir's GitHub profile commits card](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aamirsofi&theme=tokyonight)
 
 **@scientist3:**
@@ -243,23 +211,13 @@ Groovy       2 mins          ░░░░░░░░░░░░░░░░░
 ### ☕ Support Me
 
 <div align="center">
-  
+
 If you like what I do, maybe consider buying me a coffee/tea 🥺👉👈
 
 <a href="https://www.buymeacoffee.com/scientist3" target="_blank">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" />
 </a>
-  
-</div>
 
----
-
-### 🎨 Snake Game Contribution
-
-<div align="center">
-  
-![Snake animation](https://github.com/aamirsofi/aamirsofi/blob/output/github-contribution-grid-snake.svg)
-  
 </div>
 
 ---
